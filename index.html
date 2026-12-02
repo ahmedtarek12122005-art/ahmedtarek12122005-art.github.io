@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>طارق أحمد محمد إسماعيل | مطوّر أتمتة وذكاء اصطناعي</title>
+<meta name="description" content="طارق أحمد — مطوّر أتمتة وذكاء اصطناعي (n8n). أبني بوتات محادثة ووكلاء ذكاء اصطناعي وأنظمة أتمتة للطلبات والمخزون للمحلات والشركات.">
+<meta property="og:title" content="طارق أحمد | مطوّر أتمتة وذكاء اصطناعي">
+<meta property="og:description" content="بوتات محادثة، وكلاء ذكاء اصطناعي، وأتمتة طلبات ومخزون — شغل حقيقي مبني ومتجرّب.">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --bg:#0f172a; --bg2:#1e293b; --card:#ffffff; --ink:#0f172a; --muted:#475569;
+    --accent:#0d9488; --accent-dark:#0f766e; --gold:#d97706; --line:#e2e8f0;
+    --soft:#f1f5f9; --radius:16px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0}
+  body{font-family:"Segoe UI", Tahoma, Arial, sans-serif; background:var(--soft); color:var(--ink); line-height:1.8}
+  a{color:var(--accent-dark); text-decoration:none}
+  .wrap{max-width:1020px; margin:0 auto; padding:0 20px}
+  /* Header */
+  header{position:sticky; top:0; z-index:10; background:rgba(15,23,42,.97); color:#fff; backdrop-filter:blur(4px)}
+  header .wrap{display:flex; align-items:center; justify-content:space-between; min-height:58px}
+  .brand{font-weight:800; font-size:19px; color:#fff}
+  .brand span{color:#2dd4bf}
+  nav a{color:#cbd5e1; margin-inline-start:20px; font-size:15px}
+  nav a:hover{color:#fff}
+  /* Hero */
+  .hero{background:linear-gradient(160deg, var(--bg) 0%, #134e4a 100%); color:#fff; padding:64px 0 56px}
+  .hero h1{font-size:clamp(28px, 5vw, 44px); line-height:1.35; margin-bottom:10px}
+  .hero h1 span{color:#2dd4bf}
+  .hero .subtitle{font-size:19px; color:#a7f3d0; font-weight:700; margin-bottom:14px}
+  .hero p{color:#e2e8f0; max-width:640px; font-size:17px}
+  .badges{margin:22px 0; display:flex; flex-wrap:wrap; gap:10px}
+  .badge{background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.25); color:#fff; padding:5px 14px; border-radius:999px; font-size:14px}
+  .cta-row{display:flex; flex-wrap:wrap; gap:12px; margin-top:8px}
+  .btn{display:inline-block; padding:12px 26px; border-radius:999px; font-weight:700; font-size:16px; border:2px solid transparent}
+  .btn-primary{background:var(--accent); color:#fff}
+  .btn-primary:hover{background:var(--accent-dark)}
+  .btn-ghost{border-color:#94a3b8; color:#fff}
+  .btn-ghost:hover{border-color:#fff}
+  /* Sections */
+  section{padding:56px 0}
+  section h2{font-size:26px; margin-bottom:8px}
+  section h2::after{content:""; display:block; width:56px; height:4px; background:var(--accent); border-radius:2px; margin-top:8px}
+  .lead{color:var(--muted); margin-bottom:28px; max-width:700px}
+  .grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:18px}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:24px; box-shadow:0 2px 10px rgba(15,23,42,.05)}
+  .card .icon{font-size:30px; margin-bottom:10px}
+  .card h3{font-size:18px; margin-bottom:8px}
+  .card p{color:var(--muted); font-size:15px}
+  .price-tag{display:inline-block; margin-top:14px; background:#ecfdf5; color:var(--accent-dark); font-weight:700; font-size:14px; padding:4px 12px; border-radius:999px}
+  /* Case study */
+  .case{background:var(--bg2); color:#f1f5f9}
+  .case h2{color:#fff}
+  .case .lead{color:#cbd5e1}
+  .case-grid{display:grid; grid-template-columns:1fr 1fr; gap:18px}
+  .case-card{background:#334155; border:1px solid #475569; border-radius:var(--radius); padding:24px}
+  .case-card h3{color:#5eead4; font-size:18px; margin-bottom:10px}
+  .case-card p, .case-card li{color:#e2e8f0; font-size:15px}
+  .case-card ul{padding-inline-start:20px}
+  .case-card li{margin-bottom:6px}
+  .chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:18px}
+  .chip{background:#0f172a; color:#a7f3d0; border:1px solid #2dd4bf55; padding:4px 12px; border-radius:999px; font-size:13px}
+  .live{display:inline-block; background:#14532d; color:#bbf7d0; font-weight:700; font-size:14px; padding:4px 14px; border-radius:999px; margin-bottom:14px}
+  /* Lists */
+  .two-col{display:grid; grid-template-columns:1fr 1fr; gap:18px}
+  .skill-list{list-style:none}
+  .skill-list li{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 16px; margin-bottom:10px; font-size:15px}
+  .skill-list li b{color:var(--accent-dark)}
+  .cert{background:#fffbeb; border:1px solid #fde68a; border-radius:10px; padding:12px 16px; margin-bottom:10px; font-size:15px}
+  .cert b{color:#92400e}
+  /* Steps */
+  .steps{display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:18px; counter-reset:step}
+  .step{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:24px; position:relative}
+  .step .num{width:40px; height:40px; border-radius:50%; background:var(--accent); color:#fff; font-weight:800; font-size:19px; display:flex; align-items:center; justify-content:center; margin-bottom:12px}
+  .step h3{font-size:17px; margin-bottom:6px}
+  .step p{color:var(--muted); font-size:15px}
+  /* Contact */
+  .contact-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:18px}
+  .contact-card{background:var(--bg); color:#fff; border-radius:var(--radius); padding:24px; text-align:center}
+  .contact-card .icon{font-size:28px; margin-bottom:8px}
+  .contact-card h3{font-size:16px; color:#5eead4; margin-bottom:4px}
+  .contact-card a{color:#fff; font-weight:700; word-break:break-all}
+  .contact-card p{color:#cbd5e1; font-size:14px}
+  footer{background:var(--bg); color:#94a3b8; text-align:center; padding:24px 0; font-size:14px}
+  @media (max-width:700px){
+    .case-grid, .two-col{grid-template-columns:1fr}
+    nav a{margin-inline-start:12px; font-size:14px}
+    section{padding:40px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">طارق أحمد <span>| أتمتة وذكاء اصطناعي</span></div>
+    <nav>
+      <a href="#services">خدماتي</a>
+      <a href="#project">مشروعي</a>
+      <a href="#github">مشاريع GitHub</a>
+      <a href="#skills">مهاراتي</a>
+      <a href="#contact">تواصل معي</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<div class="hero">
+  <div class="wrap">
+    <h1>طارق أحمد محمد إسماعيل<br><span>مطوّر أتمتة وذكاء اصطناعي</span></h1>
+    <div class="subtitle">n8n • بوتات محادثة • وكلاء ذكاء اصطناعي</div>
+    <p>أبني أنظمة بترد على عملاءك، وتاخد طلباتهم، وتسجّلها — وأنت مشغول في شغلك. شغل حقيقي مبني ومتجرّب، مش كلام على ورق: بوت يرد بالعامية المصرية، ويحسب الخصومات، ويبلّغك بكل طلب لحظيًا.</p>
+    <div class="badges">
+      <span class="badge">📍 المقطم، القاهرة — شغل عن بُعد</span>
+      <span class="badge">🎓 نظم معلومات إدارية — الفرقة الرابعة</span>
+      <span class="badge">💼 متاح لشغل فريلانس</span>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://wa.me/201096741376" target="_blank" rel="noopener">كلّمني واتساب</a>
+      <a class="btn btn-ghost" href="#project">شوف شغلي 👇</a>
+      <a class="btn btn-ghost" href="https://github.com/ahmedtarek12122005-art" target="_blank" rel="noopener">حسابي على GitHub</a>
+    </div>
+  </div>
+</div>
+
+<!-- About -->
+<section id="about">
+  <div class="wrap">
+    <h2>نبذة عني</h2>
+    <p class="lead">أنا طارق، طالب في الفرقة الرابعة بكلية نظم معلومات إدارية (Modern Academy)، ومطوّر أتمتة وذكاء اصطناعي. بشتغل بـ n8n وبناء الـ prompts، وعندي محل خاص بيّا (رز الخطاب) — فأنا ببني الأنظمة دي من واقع شغل حقيقي، مش من كورسات بس: البوت اللي بيرد على عملاء محلي هو نفس النظام اللي أقدر أبنيه لمحلك أو شركتك.</p>
+    <p class="lead">العربية لغتي الأم، والإنجليزية أساسية — وبكتب البوتات والأنظمة بالعربي أولًا، وباللهجة المصرية اللي عملاءك بيفهموها.</p>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services" style="background:#fff">
+  <div class="wrap">
+    <h2>خدماتي</h2>
+    <p class="lead">أي خدمة من دول بتتفصّل على شغلك أنت — كلّمني واحكيلي محتاج إيه، ونتفق على التفاصيل والسعر قبل ما نبدأ.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">💬</div>
+        <h3>بوت محادثة للعملاء</h3>
+        <p>بوت يرد على عملاءك على تيليجرام وفيسبوك ماسنجر (وواتساب حسب المتاح)، يجاوب على الأسئلة الشائعة، ويعرض الأسعار، وياخد الطلبات — 24 ساعة.</p>
+        <span class="price-tag">تواصل للاتفاق</span>
+      </div>
+      <div class="card">
+        <div class="icon">🤖</div>
+        <h3>وكيل ذكاء اصطناعي لخدمة العملاء</h3>
+        <p>وكيل AI بيرد زي موظف حقيقي من المحل: بالعامية المصرية أو الإنجليزية حسب لغة العميل، بيفهم الأخطاء الإملائية، وبيعتذر ويصعّد الشكاوى للمشرف، ومش بيخترع أسعار أو عروض مش موجودة.</p>
+        <span class="price-tag">تواصل للاتفاق</span>
+      </div>
+      <div class="card">
+        <div class="icon">🧾</div>
+        <h3>أتمتة الطلبات والمخزون</h3>
+        <p>نظام يسجّل الطلبات تلقائيًا في Google Sheets، يحسب الإجمالي والخصومات، يطلّع رقم طلب، ويحسب الداخل والخارج من المخزون وقيمته — من غير شغل يدوي.</p>
+        <span class="price-tag">تواصل للاتفاق</span>
+      </div>
+      <div class="card">
+        <div class="icon">🔗</div>
+        <h3>ربط الأنظمة والـ Webhooks</h3>
+        <p>أربط موقعك ونماذجك والشيتات والبوتات في نظام واحد بـ n8n: طلب من الموقع يوصل للبوت، والبوت يسجّله، وانت يجيلك إشعار فوري على تيليجرام.</p>
+        <span class="price-tag">تواصل للاتفاق</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Featured project -->
+<section id="project" class="case">
+  <div class="wrap">
+    <h2>مشروع مميز: نظام رز الخطاب — النظام الموحد</h2>
+    <p class="lead">رز الخطاب محل جملة أرز بقاله 5 سنين في السوق، بيورّد لشركات وفنادق ومطاعم وتجّار. بنيت له نظام أتمتة كامل بـ n8n بيدير الرسائل والطلبات والمخزون من مكان واحد.</p>
+    <div class="case-grid">
+      <div class="case-card">
+        <h3>إيه اللي اتبنى؟</h3>
+        <ul>
+          <li>وركفلو موحّد واحد (22 خطوة) بيستقبل رسائل <b>تيليجرام وماسنجر</b> مع بعض، ويرجّع الرد لنفس القناة اللي جت منها الرسالة.</li>
+          <li>وكيل ذكاء اصطناعي (Gemini) بيرد بالعامية المصرية أو الإنجليزية حسب لغة العميل، وبيفتكر آخر 6 رسائل مع كل عميل.</li>
+          <li>قائمة الأسعار بتتقرأ لحظيًا من النظام — البوت عمره ما بيخترع سعر.</li>
+          <li>صفحة فيسبوك + بوت ماسنجر (ManyChat) وموقع طلبات أونلاين مربوط بنفس النظام.</li>
+        </ul>
+      </div>
+      <div class="case-card">
+        <h3>النظام بيعمل إيه؟</h3>
+        <ul>
+          <li>بيجاوب على كل سؤال لوحده: السعر لما يتسأل عن السعر، والعنوان لما يتسأل عن العنوان.</li>
+          <li>بياخد الطلب كامل (الصنف والكمية والاسم والتليفون والعنوان) ويأكد مع العميل قبل التسجيل.</li>
+          <li>بيحسب <b>خصم 12% للتجار</b> تلقائيًا، ويطلّع رقم طلب.</li>
+          <li>بيسجّل الطلب في Google Sheets، ويبعت <b>إشعار فوري لصاحب المحل على تيليجرام</b> بكل التفاصيل.</li>
+          <li>بيتابع المخزون: الداخل والخارج والرصيد والقيمة.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="chips">
+      <span class="chip">n8n (مستضاف على سيرفر سحابي)</span>
+      <span class="chip">Telegram Bot API</span>
+      <span class="chip">Facebook Messenger</span>
+      <span class="chip">Google Sheets</span>
+      <span class="chip">Gemini AI</span>
+      <span class="chip">Webhooks</span>
+      <span class="chip">Docker</span>
+    </div>
+    <p style="margin-top:20px; color:#cbd5e1; font-size:15px">بوت تيليجرام بتاع المحل: <a href="https://t.me/elkhattab_rice_bot" target="_blank" rel="noopener" style="color:#5eead4; font-weight:700">@elkhattab_rice_bot</a></p>
+  </div>
+</section>
+
+<!-- Other projects -->
+<section id="projects">
+  <div class="wrap">
+    <h2>مشاريع أخرى</h2>
+    <p class="lead">مشاريع نفذتها خلال شغلي على الأتمتة والذكاء الاصطناعي:</p>
+    <div class="grid">
+      <div class="card"><h3>📱 بوت واتساب لاستقبال استفسارات العملاء</h3><p>بوت بيرد تلقائيًا على رسائل العملاء ويستفسر عن طلباتهم.</p></div>
+      <div class="card"><h3>📊 بوت تيليجرام + Google Sheets</h3><p>بوت بيرد على المستخدمين ويسجّل البيانات اللي بيبعتوها في شيت.</p></div>
+      <div class="card"><h3>📷 نظام تقييم بالـ QR Code</h3><p>عميل يعمل سكان للكود، يقيّم الخدمة، والتقييم يتسجّل في Google Sheets.</p></div>
+      <div class="card"><h3>🏷️ وكيل ذكاء اصطناعي لبراند Genora</h3><p>وكيل AI مخصّص لبراند Genora مع برومبتات مكتوبة على هوية البراند.</p></div>
+      <div class="card"><h3>📝 تطبيق Jotform بدون كود</h3><p>تطبيق نماذج وتجميع بيانات مبني بـ Jotform.</p></div>
+      <div class="card"><h3>🛒 موقع طلبات أونلاين — رز الخطاب</h3><p>موقع طلبات مربوط مباشرة بنظام الأتمتة: الطلب من الموقع بيوصل للبوت ويتسجّل.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GitHub -->
+<section id="github" style="background:#fff">
+  <div class="wrap">
+    <h2>المشاريع على GitHub</h2>
+    <p class="lead">ورك فلوهات n8n جاهزة للاستيراد — الكود مفتوح، وكل الأسرار فيه متبدلة بأماكن مؤقتة تملاها بالقيم بتاعتك قبل التشغيل.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>النظام الموحد — رز الخطاب</h3>
+        <p>بوت خدمة عملاء على تيليجرام وماسنجر مع بعض (22 خطوة): وكيل Gemini بالعامية المصرية، ذاكرة آخر 6 رسائل، تسجيل طلبات في Google Sheets وإشعار فوري لصاحب المحل.</p>
+        <p style="margin-top:12px"><a href="https://github.com/ahmedtarek12122005-art/elkhattab-n8n-workflows/tree/main/workflows/elkhattab-unified" target="_blank" rel="noopener" style="font-weight:700">شوف الورك فلو على GitHub ←</a></p>
+      </div>
+      <div class="card">
+        <h3>الطلبات وقائمة الأسعار</h3>
+        <p>ويبهوكين (8 خطوات): استقبال الطلبات وحساب الإجمالي وخصم 12% للتجار وتسجيلها في الشيت، وقائمة أسعار لحظية بالـ 6 أصناف.</p>
+        <p style="margin-top:12px"><a href="https://github.com/ahmedtarek12122005-art/elkhattab-n8n-workflows/tree/main/workflows/elkhattab-orders-menu" target="_blank" rel="noopener" style="font-weight:700">شوف الورك فلو على GitHub ←</a></p>
+      </div>
+      <div class="card">
+        <h3>المخزون والداخل والخارج</h3>
+        <p>حساب حركة المخزون (3 خطوات): الرصيد قبل وبعد، وقيمة المخزون، والصف الجاهز للتسجيل — من كود الصنف والكمية والاتجاه.</p>
+        <p style="margin-top:12px"><a href="https://github.com/ahmedtarek12122005-art/elkhattab-n8n-workflows/tree/main/workflows/elkhattab-stock" target="_blank" rel="noopener" style="font-weight:700">شوف الورك فلو على GitHub ←</a></p>
+      </div>
+      <div class="card">
+        <h3>بوت فيسبوك ماسنجر</h3>
+        <p>نسخة n8n المستقلة من بوت الماسنجر (5 خطوات): استقبال رسائل الصفحة والرد بقائمة الأسعار أو ملخص الطلب. ملاحظة: نود الإرسال محتاج استكمال قبل التشغيل.</p>
+        <p style="margin-top:12px"><a href="https://github.com/ahmedtarek12122005-art/elkhattab-n8n-workflows/tree/main/workflows/elkhattab-messenger" target="_blank" rel="noopener" style="font-weight:700">شوف الورك فلو على GitHub ←</a></p>
+      </div>
+    </div>
+    <p style="margin-top:24px; font-size:16px">المستودع كامل: <a href="https://github.com/ahmedtarek12122005-art/elkhattab-n8n-workflows" target="_blank" rel="noopener" style="font-weight:700" dir="ltr">github.com/ahmedtarek12122005-art/elkhattab-n8n-workflows</a> — وبروفايلي: <a href="https://github.com/ahmedtarek12122005-art" target="_blank" rel="noopener" style="font-weight:700" dir="ltr">github.com/ahmedtarek12122005-art</a></p>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills" style="background:#fff">
+  <div class="wrap">
+    <h2>مهاراتي وشهاداتي</h2>
+    <div class="two-col">
+      <div>
+        <ul class="skill-list">
+          <li><b>الذكاء الاصطناعي والـ Prompt Engineering:</b> كتابة System Prompts، تعليمات مخصّصة، إعداد وكلاء AI</li>
+          <li><b>أتمتة سير العمل (n8n):</b> تصميم وركفلو، Triggers، وتجميع البيانات تلقائيًا</li>
+          <li><b>التعامل مع البيانات:</b> Google Sheets, Airtable، تسجيل وتنظيم المعلومات</li>
+          <li><b>الربط والتكامل:</b> APIs و Webhooks</li>
+          <li><b>منصات وأدوات:</b> Jotform, Telegram, WhatsApp, Facebook Messenger</li>
+          <li><b>برمجة:</b> Java</li>
+        </ul>
+      </div>
+      <div>
+        <div class="cert"><b>🎓 RAY GROUP — Prompt Engineering</b><br>شهادة في هندسة الأوامر (Prompt Engineering)</div>
+        <div class="cert"><b>🎓 RAY GROUP — AI Automation</b><br>شهادة في أتمتة الذكاء الاصطناعي</div>
+        <div class="cert"><b>🎓 RAY GROUP — Advanced AI Automation</b><br>شهادة متقدمة في أتمتة الذكاء الاصطناعي</div>
+        <div class="cert"><b>💼 خبرة عملية</b><br>مبيعات برمجيات — Corvine • مشاريع برمجة وإلكترونيات — الكهرباء، الهضبة • صاحب محل رز الخطاب (من 2021)</div>
+        <div class="cert"><b>🎓 التعليم</b><br>Modern Academy — نظم معلومات إدارية (BIS)، الفرقة الرابعة، الدرجة قيد الدراسة</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- How we work -->
+<section id="process">
+  <div class="wrap">
+    <h2>هنشتغل مع بعض إزاي؟</h2>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>كلّمني واحكيلي</h3><p>ابعتلي على واتساب أو الإيميل: إيه شغلك، وإيه المشكلة اللي بتضيّع وقتك كل يوم مع العملاء أو الطلبات.</p></div>
+      <div class="step"><div class="num">2</div><h3>نتفق قبل ما نبدأ</h3><p>هقولك بالظبط هبني إيه، وهياخد وقت قد إيه، وهيكلف كام — ومفيش شغل بيبدأ من غير اتفاق واضح.</p></div>
+      <div class="step"><div class="num">3</div><h3>استلم نظام شغال</h3><p>بسلّمك النظام شغال ومتجرّب، وبشرحلك تشغّله وتتابعه إزاي — ولو حاجة وقفت بعد الاستلام، كلّمني.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" style="background:#fff">
+  <div class="wrap">
+    <h2>تواصل معي</h2>
+    <p class="lead">متاح لشغل فريلانس — على مستقل، فيسبوك، أو مباشرة. أسرع طريقة للوصول ليّا هي واتساب.</p>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="icon">📱</div>
+        <h3>واتساب / تليفون</h3>
+        <a href="https://wa.me/201096741376" target="_blank" rel="noopener" dir="ltr">+20 109 674 1376</a>
+      </div>
+      <div class="contact-card">
+        <div class="icon">✉️</div>
+        <h3>الإيميل</h3>
+        <a href="mailto:ahmedtarek12122005@gmail.com">ahmedtarek12122005@gmail.com</a>
+      </div>
+      <div class="contact-card">
+        <div class="icon">💼</div>
+        <h3>لينكدإن</h3>
+        <a href="https://www.linkedin.com/in/tarek-ahmed-0822a9300" target="_blank" rel="noopener" dir="ltr">linkedin.com/in/tarek-ahmed-0822a9300</a>
+      </div>
+      <div class="contact-card">
+        <div class="icon">🎵</div>
+        <h3>تيك توك</h3>
+        <a href="https://www.tiktok.com/@tarekahmed8671" target="_blank" rel="noopener" dir="ltr">@tarekahmed8671</a>
+      </div>
+      <div class="contact-card">
+        <div class="icon">🐙</div>
+        <h3>GitHub</h3>
+        <a href="https://github.com/ahmedtarek12122005-art" target="_blank" rel="noopener" dir="ltr">github.com/ahmedtarek12122005-art</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 طارق أحمد محمد إسماعيل — مطوّر أتمتة وذكاء اصطناعي • المقطم، القاهرة • <a href="https://github.com/ahmedtarek12122005-art" target="_blank" rel="noopener" style="color:#5eead4">GitHub</a></div>
+</footer>
+
+</body>
+</html>
